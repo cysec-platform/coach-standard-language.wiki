@@ -1,5 +1,8 @@
 ## General
 
+- [Home](Home)
+- [Language](Language)
+
 ## Command reference
 
 ### Variables
