@@ -8,7 +8,7 @@
   </div>
 
   <div class="command-description">
-    <p>This command creates a new recommendation and adds it to the <code>RecommendationFactory</code>.</p>
+    <p>This command creates a new recommendation.</p>
     <p>Each recommendation is identified by a unique <code>recommendationName</code> and includes various display properties. Optionally, a comma-separated list of tags can be provided for categorization.</p>
   </div>
 
