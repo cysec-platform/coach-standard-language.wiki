@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Language](Language)
 - [Practical Examples](PracticalExamples)
+- [Coach and Platform interaction](Coach_and_Platform_interaction)
 
 ## Command reference
 
