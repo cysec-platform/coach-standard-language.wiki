@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Language](Language)
+- [Practical Examples](PracticalExamples)
 
 ## Command reference
 
