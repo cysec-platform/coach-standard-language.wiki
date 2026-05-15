@@ -1,3 +1,11 @@
+This Wiki contains documentation about the Coach Standard Language (CSL) project of the CySec Platform.
+There are other documentations that might be useful to get more context about the project as a whole:
+
+- [CySec Platform](https://github.com/cysec-platform/cysec-platform/wiki)
+- [CySec Translation Tool](https://github.com/cysec-platform/cysec-translation-tool)
+- [CySec Coach Maven Plugin](https://github.com/cysec-platform/cysec-coach-maven-plugin)
+- [CySec Flatifier](https://github.com/cysec-platform/cysec-flatifier)
+
 # Coach Standard Language
 
 The coach standard language (CSL) is a custom DSL for use with the CySec platform.
